@@ -19,9 +19,9 @@
 | **[new-vision-demo](https://github.com/BananaTheWise/new-vision-demo)** | `HTML` `React` `Vite` `OSRM` | Live bilingual (Arabic RTL / English) Fuel Calculator PWA & Fleet Admin Dashboard ([Live Demo](https://bananathewise.github.io/new-vision-demo/)) | <img src="https://raw.githubusercontent.com/BananaTheWise/new-vision-demo/main/docs/screenshots/fleet.png" width="210" alt="New Vision Fleet"> |
 | **[pearn](https://github.com/BananaTheWise/pearn)** | `Flutter` `Dart` `Supabase` | Cross-platform programming learning platform with lessons, exams, XP & role-based dashboards (+ [`pearn_courses`](https://github.com/BananaTheWise/pearn_courses)) | <img src="https://raw.githubusercontent.com/BananaTheWise/pearn/main/lib/assets/image/screenshots/courseCatalog.png" width="210" alt="Pearn"> |
 | **[NumNum_Whoisthere](https://github.com/BananaTheWise/NumNum_Whoisthere)** | `Python` `Gradio` `scikit-learn` | Handwritten digit recognition (MNIST) combining supervised, unsupervised & voting ensemble voters | <img src="https://raw.githubusercontent.com/BananaTheWise/NumNum_Whoisthere/main/imgs/main_block.png" width="210" alt="NumNum Whoisthere"> |
-| **[7ARRBELKATKOT](https://github.com/BananaTheWise/7ARRBELKATKOT)** | `JavaScript` `Phaser 3` | Fast-paced 2D space shooter with Ice & Lava bosses, Endless mode, ship shop & local 2-player co-op | <img src="https://raw.githubusercontent.com/BananaTheWise/7ARRBELKATKOT/main/docs/screenshots/boss-or-endless.png" width="210" alt="7ARRBELKATKOT"> |
-| **[EcommerceNader](https://github.com/BananaTheWise/EcommerceNader)** | `React 19` `Vite 8` | FLUX — animated luxury streetwear storefront prototype with aurora hero, cart drawer & checkout flow | <img src="https://raw.githubusercontent.com/BananaTheWise/EcommerceNader/main/docs/screenshots/hero.png" width="210" alt="FLUX Storefront"> |
+| **[7ARRBELKATKOT](https://github.com/BananaTheWise/7ARRBELKATKOT)** | `JavaScript` `Phaser 3` | Fast-paced 2D space shooter with Ice & Lava bosses, Endless mode, ship shop & local 2-player co-op | <img src="https://raw.githubusercontent.com/BananaTheWise/7ARRBELKATKOT/main/docs/screenshots/menu.png" width="210" alt="7ARRBELKATKOT"> |
 | **[simple_quiz_game](https://github.com/BananaTheWise/simple_quiz_game)** | `Flutter` `Drift` `SQLite` | Offline-first quiz game with configurable categories, instant feedback & persistent score history | <img src="https://raw.githubusercontent.com/BananaTheWise/simple_quiz_game/main/lib/assets/screenshots/main_menu.png" width="210" alt="Simple Quiz Game"> |
+| **[TheoryOfComputation](https://github.com/BananaTheWise/TheoryOfComputation)** | `Python` `PyQt5` `pytest` | Regex ↔ NFA ↔ DFA ↔ CFG converter, DFA canvas & plain-English describer | <img src="https://raw.githubusercontent.com/BananaTheWise/TheoryOfComputation/master/docs/screenshots/presentation.png" width="210" alt="Theory of Computation"> |
 
 ---
 
@@ -29,7 +29,6 @@
 
 | Project | Language / UI | Focus |
 | :--- | :--- | :--- |
-| **[TheoryOfComputation](https://github.com/BananaTheWise/TheoryOfComputation)** | `Python` `PyQt5` `pytest` | Regex ↔ NFA ↔ DFA ↔ CFG converter, DFA canvas & plain-English describer |
 | **[ModelingProject](https://github.com/BananaTheWise/ModelingProject)** | `Python` `PySide6` | **0IQMachine** — 6 modeling & simulation modules with CSV / JSON / TXT / SQLite export |
 | **[OS](https://github.com/BananaTheWise/OS)** | `Python` `PySide6` | CPU Scheduling Simulator (FCFS, SJF, SRTF, Priority, Preemptive Priority, Round Robin) + Gantt chart |
 | **[DiskScheduling-PageReplacment](https://github.com/BananaTheWise/DiskScheduling-PageReplacment)** | `Java` `Swing` | 6 Disk Scheduling & 4 Page Replacement algorithms with comparative metrics |
