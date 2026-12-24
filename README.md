@@ -6,7 +6,6 @@
 
 [![GitHub Followers](https://img.shields.io/github/followers/BananaTheWise?style=for-the-badge&color=1f6feb&labelColor=0d1117)](https://github.com/BananaTheWise?tab=followers)
 [![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/BananaTheWise&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=2ea043&labelColor=0d1117)](https://github.com/BananaTheWise?tab=repositories)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-New%20Vision-8957e5?style=for-the-badge&labelColor=0d1117)](https://bananathewise.github.io/new-vision-demo/)
 
 </div>
 
@@ -16,7 +15,6 @@
 
 | Project | Stack | What It Does | Preview |
 | :--- | :--- | :--- | :---: |
-| **[new-vision-demo](https://github.com/BananaTheWise/new-vision-demo)** | `HTML` `React` `Vite` `OSRM` | Live bilingual (Arabic RTL / English) Fuel Calculator PWA & Fleet Admin Dashboard ([Live Demo](https://bananathewise.github.io/new-vision-demo/)) | <img src="https://raw.githubusercontent.com/BananaTheWise/new-vision-demo/main/docs/screenshots/fleet.png" width="210" alt="New Vision Fleet"> |
 | **[pearn](https://github.com/BananaTheWise/pearn)** | `Flutter` `Dart` `Supabase` | Cross-platform programming learning platform with lessons, exams, XP & role-based dashboards (+ [`pearn_courses`](https://github.com/BananaTheWise/pearn_courses)) | <img src="https://raw.githubusercontent.com/BananaTheWise/pearn/main/lib/assets/image/screenshots/courseCatalog.png" width="210" alt="Pearn"> |
 | **[NumNum_Whoisthere](https://github.com/BananaTheWise/NumNum_Whoisthere)** | `Python` `Gradio` `scikit-learn` | Handwritten digit recognition (MNIST) combining supervised, unsupervised & voting ensemble voters | <img src="https://raw.githubusercontent.com/BananaTheWise/NumNum_Whoisthere/main/imgs/main_block.png" width="210" alt="NumNum Whoisthere"> |
 | **[7ARRBELKATKOT](https://github.com/BananaTheWise/7ARRBELKATKOT)** | `JavaScript` `Phaser 3` | Fast-paced 2D space shooter with Ice & Lava bosses, Endless mode, ship shop & local 2-player co-op | <img src="https://raw.githubusercontent.com/BananaTheWise/7ARRBELKATKOT/main/docs/screenshots/main-menu.png" width="210" alt="7ARRBELKATKOT"> |
